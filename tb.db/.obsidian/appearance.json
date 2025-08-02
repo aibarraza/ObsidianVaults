@@ -1,0 +1,10 @@
+{
+  "theme": "obsidian",
+  "accentColor": "#69b1e8",
+  "cssTheme": "Obsidian gruvbox",
+  "baseFontSizeAction": true,
+  "enabledCssSnippets": [
+    "obsidian",
+    "red_tag"
+  ]
+}

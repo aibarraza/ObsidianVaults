@@ -1,0 +1,290 @@
+{
+  "main": {
+    "id": "6ab70708ce489e22",
+    "type": "split",
+    "children": [
+      {
+        "id": "71d3d94450582214",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9be35b66fb3007c7",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.9.6"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.9.6"
+            }
+          },
+          {
+            "id": "7ca026c028ccd796",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/prog/vim/vimm.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "vimm"
+            }
+          },
+          {
+            "id": "4fa21452549b85e2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/prog/vim/vim notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "vim notes"
+            }
+          },
+          {
+            "id": "2861b05f897bbce8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/prog/git/Single-user Git Guide.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Single-user Git Guide"
+            }
+          },
+          {
+            "id": "7ddb50f8e1fe8cfa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/prog/git/Lovable Workflow.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lovable Workflow"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "84e19e616618b3ce",
+    "type": "split",
+    "children": [
+      {
+        "id": "e0def99e2439e6d4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cbb5b3ea91deba4c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f952d4302a6cacb2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d98fc5d35c860dae",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "aadd2c30971e50f9",
+            "type": "leaf",
+            "state": {
+              "type": "file-tree-view",
+              "state": {},
+              "icon": "sheets-in-box",
+              "title": "File Tree"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 532.5
+  },
+  "right": {
+    "id": "0dc606c0c8e10d24",
+    "type": "split",
+    "children": [
+      {
+        "id": "d0a77e23f4a02356",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "124dfe02f60904ae",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "6b74098e25037df6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "691bbd0393b57e09",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "395186b62bde9269",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "templater-obsidian:Templater": false,
+      "omnisearch:Omnisearch": false,
+      "file-tree-alternative:File Tree Alternative Plugin": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "markdown-importer:Open format converter": false,
+      "workspaces:Manage workspace layouts": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "7ddb50f8e1fe8cfa",
+  "lastOpenFiles": [
+    "notes/prog/git/Single-user Git Guide.md",
+    "notes/prog/git/Lovable Workflow.md",
+    "proj/TransCo/Tooltips 1.md",
+    "proj/TransCo/Shareable Reporting Link 2.md",
+    "notes/eXp/Doc AI Notes.md",
+    "proj/TransCo/Shareable Reporting Link.md",
+    "proj/TransCo/Address Brainstorm.md",
+    "proj/TransCo/Google Integration.md",
+    "proj/TransCo/Overview.md",
+    "proj/TransCo/Reporting Dev 1.md",
+    "notes/eXp/Draft Agent names.md",
+    "notes/eXp/Doc AI/Intake Tool CCA Enhancements.md",
+    "notes/prog/vim/vimm.md",
+    "notes/prog/vim/vim notes.md",
+    "_enganche.md",
+    "CleanShot 2025-07-29 at 16.40.38@2x 1.png",
+    "CleanShot 2025-07-29 at 16.40.38@2x.png",
+    "proj/TC/cursor_review_and_explain_repository_co_25.07.29_17.25.16.md",
+    "proj/TC/cursor_review_and_explain_repository_co.md",
+    "proj/TransCo/Tab 2.5 - OCR.md",
+    "proj/TransCo/Tab 2.3 - CSV.md",
+    "proj/TransCo/Tab 2.2 - Supabase.md",
+    "proj/TransCo/Tab 2 - CHECKLIST.md",
+    "proj/TransCo/Tab 1 - TRANSACTION.md",
+    "proj/TransCo/Supabase Setup.md",
+    "proj/TransCo/PROMPTS v2.md",
+    "proj/TransCo/PROMPTS v1.md",
+    "notes/attachments/Pasted image 20250328232009.png",
+    "notes/attachments/CleanShot 2024-09-06 at 12.33.20@2x.png",
+    "notes/attachments/Untitled-1.png",
+    "notes/attachments/Untitled-2.png",
+    "notes/attachments/Pasted image 20250612144703.png",
+    "notes/attachments/Pasted image 20241002122536.png",
+    "notes/attachments/Pasted image 20241002122545.png",
+    "notes/attachments/CleanShot 2024-09-03 at 18.49.09@2x.png",
+    "notes/attachments",
+    "notes/eXp/attachments",
+    "proj/TransCo/Bulk Import.md",
+    "proj/TC/proj/TC",
+    "proj/TC/proj",
+    "proj/TransCo",
+    "notes/Slack",
+    "notes/macos",
+    "macos",
+    "proj/Daily Backup",
+    "notes/prog/md"
+  ]
+}

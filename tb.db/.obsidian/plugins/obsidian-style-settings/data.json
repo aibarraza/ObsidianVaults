@@ -1,0 +1,14 @@
+{
+  "chime-theme@@theme-settings": "theme-gruvbox",
+  "chime-theme@@hide-dividers": false,
+  "chime-theme@@cards-layout": true,
+  "chime-theme@@classic-layout": false,
+  "chime-theme@@line-style": "line-style-solid",
+  "chime-theme@@border-width": 1.2,
+  "chime-theme@@border-radius-average": 11,
+  "chime-theme@@file-line-width": "500px",
+  "chime-theme@@folder-color-options": "folder-rainbow-backgrounds",
+  "chime-theme@@tab-text-color-focused-active-current": "var(--text-accent)",
+  "file-tree-alternative-plugin@@oz-fta-file-font-size": 14,
+  "file-tree-alternative-plugin@@oz-fta-folder-font-size": 14
+}

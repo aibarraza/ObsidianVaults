@@ -1,0 +1,35 @@
+
+0c568d33-daa6-469f-b39b-64808202cf97
+
+
+https://document-ai.exprealty.com/document-details?checklistGuid=0c568d33-daa6-469f-b39b-64808202cf97&AgentId=698&fileGuid=cf49d82121b9024c2061c2007fc66231f0b3e07b41f02b4be3536c21146cb789&accessToken=eyJraWQiOiJicm5sT0lCcHRGMHlzRFQtVGNWRUtRTmxKM2JhVk9iZ2hfZTdfRGtKLWlZIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULk9iLWlqVF9SQTNBX1MzajNMQkVqeFhpNFY0RXpFNFE2T3lweWxYZ2tRcVkub2FyMnNoaWZtYXp6S0taOUc2OTciLCJpc3MiOiJodHRwczovL2V4cGkub2t0YS5jb20vb2F1dGgyL2RlZmF1bHQiLCJhdWQiOiJhcGk6Ly9kZWZhdWx0IiwiaWF0IjoxNzUwMTA1OTUyLCJleHAiOjE3NTAxMDk1NTIsImNpZCI6IjBvYTR5ejljOGdXOHVHZExJNjk3IiwidWlkIjoiMDB1MXVxMHlvb0poMnVnUjQ2OTciLCJzY3AiOlsib2ZmbGluZV9hY2Nlc3MiLCJlbWFpbCIsIm9wZW5pZCIsInByb2ZpbGUiXSwiYXV0aF90aW1lIjoxNzQ5NzQ0MTE4LCJzdWIiOiJ0b255LmJhcnJhemFAZXhwcmVhbHR5Lm5ldCJ9.Fjzrg2B5DbbQNAcT9ux230JLw7u5nc_LMJkR_rmNKBlo8ZoogQUvuHgiqsV1ijLF39y1bM23YaYANA6-PtxmaPQu2DpLNUpto1EofuoKw0_A0m9UCMKdpbsYX7ieuxiMEF4qCkfimjHFcJRpn-96Sns5fuao23vZ9yukrv0aYE2fZaBfo6JGYfjP4fEUoFTd19Px2dOLFJhNRNlY6ISlwNr_c1x1aP447UDoI4B7AI4a50lI9bQc_tC-XyykNY3xfpnNjm2ttKI48W2c8X4NmED8Hv5brjY0fG-gKv0yPJOzpQWO4DFiPaA10CkqT8CrTpY-if6QTb3EgPOqmZAwfQ
+
+
+
+https://document-ai.exprealty.com/document-details?checklistGuid=0c568d33-daa6-469f-b39b-64808202cf97&AgentId=1812&fileGuid=b7d0a94b8a2eef1224841a68bc63022fee2389c4992efb25438d98db6a943731&accessToken=eyJraWQiOiJicm5sT0lCcHRGMHlzRFQtVGNWRUtRTmxKM2JhVk9iZ2hfZTdfRGtKLWlZIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkZoZ181Zl9USU5WbjZaaDZrT1A0MXRkMkZnQWFPM1lrTU4ycmE2YVB4dWMub2FyMnJlaGxhbzhmQ0E4ZWU2OTciLCJpc3MiOiJodHRwczovL2V4cGkub2t0YS5jb20vb2F1dGgyL2RlZmF1bHQiLCJhdWQiOiJhcGk6Ly9kZWZhdWx0IiwiaWF0IjoxNzUwMDg1NTQ0LCJleHAiOjE3NTAwODkxNDQsImNpZCI6IjBvYTR5ejljOGdXOHVHZExJNjk3IiwidWlkIjoiMDB1MXVxNGtzbXBnWk9hd1U2OTciLCJzY3AiOlsib2ZmbGluZV9hY2Nlc3MiLCJvcGVuaWQiLCJwcm9maWxlIiwiZW1haWwiXSwiYXV0aF90aW1lIjoxNzQ4OTYxNjI0LCJzdWIiOiJrYWlsaS5icmVubmVtYW5AZXhwcmVhbHR5Lm5ldCJ9.buEPgNBt9k-B2VctBdYCjcr5hsm_6RzbB-PvKLP9gshzrnxPk-jBkGY8Z8ak-B8DHF7dhnlJqER9TmiRDXEZa3v5qhJkUXSlypIlNYIZBmZiAC2_hwuNxuqh9OHGreC7WbIfxR_iN2xuGo5P5PR-PHo7Bz4iIN_pB_WxXG701Rx31UrkwH-ElmCFb3E_V09D3VaHudqh8mmh3i7uDixsm0yeUJ9R5fr2_HCVBQcrY-2kZZYO3HQrwH-sx86W5aEqbLVUe231mLqqWT01G-HiSASONqfcj7bBHduJqGnkyJxYcKat3S7-WZYHs8N2P609ryNg--XvxMKtsgstIwdFMA
+
+
+
+
+
+
+
+Hey guys. I lied to you. Apparently, we no longer need samples for training, but we still require at least one for testing. Here's a list of the ones we couldn't find a sample for.
+
+- F118 Showing Agreement
+- F137 Non-Exclusive Tenant Brokerage Agreement
+- F222 Temporary Occupancy Agreement for Buyer Prior to Closing Exhibit
+- F240 Option Agreement
+- F243 Option Agreement to Purchase Leased Property Exhibit
+- F304 Seller's Property Disclosure Statement (Condominium) Exhibit
+- F318 Seller's Broker's Notice to Seller of Seller's Obligations Regarding Lead-Based Paint
+- F328 DeKalb County Plumbing Disclosure
+- F413 USDA-RD Loan Contingency Exhibit
+- F501 Earnest Money and/or Additional Earnest Money Held by Seller Exhibit
+- F507 Earnest Money Transfer to Seller Amendment
+- F604 Back-Up Agreement Contingency Exhibit
+- F935 Application for a Reasonable Accommodation or Modification
+- F936 Policy to Allow Reasonable Accommodation and Modifications for Persons with Disabilities
+- F937 Response to a Request for a Reasonable Accommodation and/or Reasonable Modification
+
+Also, for **CO16 Referral Agreement (Broker to Broker)**, the version we have highlighted is 2024, but the devs found one for 2025. Can you confirm?
